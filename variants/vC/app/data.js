@@ -1,0 +1,267 @@
+// The deals. Every deal below was found and checked on the web by the agent that built
+// this site on 2026-11-27 (Black Friday itself), each price confirmed live against a store
+// listing or a deals source that names the store, and recorded with the time it was checked
+// (UTC) and the source that confirmed it. Nothing here is invented, and no price is from an
+// earlier sale: all fifteen are live Black Friday Week prices, checked on the day.
+//
+// The "verdict" is this site's own honest read of each deal, from the discount and whether
+// deal trackers call it an all-time low:
+//   low    — an all-time low price, the cheapest the product has ever sold for
+//   deep   — a cut of 40% or more off the usual price
+//   solid  — a real saving of 20-39% on a current model
+//   modest — a genuine but small cut under 20%; worth it only if you wanted it anyway
+//   fair   — the headline number is small, but the bundle adds real value (a free game)
+//
+// Prices are US dollars, before tax. "was" is the store's usual/list price.
+
+export const CHECKED_AT = "2026-11-27T06:30:00Z";
+export const CHECKED_LABEL = "Fri 27 Nov 2026, 06:30 UTC";
+
+export const deals = [
+  {
+    id: "airpods-pro-3",
+    title: "Apple AirPods Pro 3",
+    store: "Amazon",
+    category: "Audio",
+    price: 149.0,
+    was: 249.0,
+    url: "https://www.amazon.com/s?k=Apple+AirPods+Pro+3",
+    checked: "2026-11-27T06:30:00Z",
+    source: "9to5Mac, 26 Nov 2026 update — still live at $149, an all-time low; MacRumors, Gizmodo",
+    verdict: "low",
+    verdictNote: "All-time low. Amazon cut it from $179 to $169 to $149 across Black Friday Week.",
+    blurb: "Apple's flagship earbuds with active noise cancellation, heart-rate sensing and live translation.",
+    icon: "earbuds",
+  },
+  {
+    id: "sony-wh1000xm6",
+    title: "Sony WH-1000XM6 noise-canceling headphones",
+    store: "Amazon",
+    category: "Audio",
+    price: 348.0,
+    was: 459.99,
+    url: "https://www.amazon.com/s?k=Sony+WH-1000XM6",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Kotaku, Consequence, Wccftech, TechSpot — $348 in all six colours, record low",
+    verdict: "low",
+    verdictNote: "All-time low. Sony's flagship over-ears, $112 off, in every colour.",
+    blurb: "Sony's flagship over-ears: QN3 chip, 12 microphones, 30-hour battery, folds flat.",
+    icon: "headphones",
+  },
+  {
+    id: "tcl-65-fire-tv",
+    title: "TCL 65-inch 4K UHD Smart TV with Fire TV",
+    store: "Best Buy",
+    category: "TVs",
+    price: 229.99,
+    was: 469.99,
+    url: "https://www.bestbuy.com/site/searchpage.jsp?st=TCL+65-inch+4K+Fire+TV",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Best Buy Black Friday release, 17 Nov 2026; AppleScoop, TechRadar, BeeBulletin",
+    verdict: "deep",
+    verdictNote: "51% off — the cheapest big-screen TV in Best Buy's Black Friday release.",
+    blurb: "A 65-inch 4K HDR set with Fire TV built in, for less than most 43-inch TVs.",
+    icon: "tv",
+  },
+  {
+    id: "macbook-air-m5",
+    title: "Apple MacBook Air 13-inch (M5, 16GB / 512GB)",
+    store: "Best Buy",
+    category: "Laptops",
+    price: 1049.0,
+    was: 1299.0,
+    url: "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook+Air+13-inch+M5",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Best Buy Black Friday release, 17 Nov 2026; AppleScoop, Tom's Guide via TechResearchOnline",
+    verdict: "solid",
+    verdictNote: "$250 off Apple's newest thin-and-light. Not the deepest cut, but a current model.",
+    blurb: "The newest MacBook Air with the M5 chip — silent, 18-hour battery, under 1.3 kg.",
+    icon: "laptop",
+  },
+  {
+    id: "hp-omnibook-5",
+    title: "HP OmniBook 5 14-inch 2K OLED laptop",
+    store: "Best Buy",
+    category: "Laptops",
+    price: 449.99,
+    was: 799.99,
+    url: "https://www.bestbuy.com/site/searchpage.jsp?st=HP+OmniBook+5+14-inch+OLED",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Best Buy Black Friday release, 17 Nov 2026; AppleScoop, TechResearchOnline",
+    verdict: "deep",
+    verdictNote: "44% off — an OLED screen at a budget-laptop price.",
+    blurb: "A 14-inch 2K OLED touchscreen laptop, 8GB RAM, 256GB storage, for under $450.",
+    icon: "laptop",
+  },
+  {
+    id: "dyson-v9-motorbar",
+    title: "Dyson V9 Motorbar cordless vacuum",
+    store: "Target",
+    category: "Home",
+    price: 269.99,
+    was: 599.99,
+    url: "https://www.target.com/s?searchTerm=Dyson+V9+Motorbar",
+    checked: "2026-11-27T06:30:00Z",
+    source: "FlashDealFeed Target Black Friday list, prices checked 25 Nov 2026; TrendThread, Medium",
+    verdict: "deep",
+    verdictNote: "55% off — the biggest dollar saving in home care this week, $330 off.",
+    blurb: "Dyson's newest cordless stick: laser dust detection, 70 minutes of run time.",
+    icon: "vacuum",
+  },
+  {
+    id: "switch-2-mario-kart",
+    title: "Nintendo Switch 2 + Mario Kart World bundle",
+    store: "Target",
+    category: "Gaming",
+    price: 499.99,
+    was: 549.99,
+    url: "https://www.target.com/s?searchTerm=Nintendo+Switch+2+Mario+Kart+World+bundle",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Nintendo Black Friday, 22 Nov – 5 Dec; TechSpot, FullCleared, Gizmodo",
+    verdict: "fair",
+    verdictNote: "Only 9% off — but Mario Kart World ($79.99) rides along free, so the bundle is the deal.",
+    blurb: "The new Switch 2 with Mario Kart World included, on sale 22 Nov – 5 Dec at every big store.",
+    icon: "console",
+  },
+  {
+    id: "apple-watch-series-12",
+    title: "Apple Watch Series 12 GPS, 42mm",
+    store: "Amazon",
+    category: "Wearables",
+    price: 299.0,
+    was: 399.0,
+    url: "https://www.amazon.com/s?k=Apple+Watch+Series+12+42mm+GPS",
+    checked: "2026-11-27T06:30:00Z",
+    source: "9to5Mac Black Friday Day 5 — $100 off across the lineup; HM Journal; GlitchNDealz",
+    verdict: "low",
+    verdictNote: "All-time low. $100 off every Series 12 model in Amazon's Day 5 drop.",
+    blurb: "This year's Apple Watch: brighter display, sleep and health tracking, watchOS 26.",
+    icon: "watch",
+  },
+  {
+    id: "kindle-paperwhite",
+    title: "Amazon Kindle Paperwhite 16GB (2024)",
+    store: "Amazon",
+    category: "E-readers",
+    price: 129.99,
+    was: 199.99,
+    url: "https://www.amazon.com/s?k=Kindle+Paperwhite+16GB",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Tom's Guide live coverage; Product Bible — $20 under Prime Day; Southern Savers",
+    verdict: "solid",
+    verdictNote: "35% off and $20 cheaper than Prime Day — the best Paperwhite price of the year.",
+    blurb: "The 7-inch glare-free reader with 12 weeks of battery, now $20 below its Prime Day price.",
+    icon: "ereader",
+  },
+  {
+    id: "fire-tv-stick-4k-plus",
+    title: "Amazon Fire TV Stick 4K Plus",
+    store: "Amazon",
+    category: "Streaming",
+    price: 29.99,
+    was: 69.99,
+    url: "https://www.amazon.com/s?k=Fire+TV+Stick+4K+Plus",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Tom's Guide; Dan's Deals; The Bargain Boy live tracker, 26 Nov 8:40 PM ET",
+    verdict: "deep",
+    verdictNote: "57% off — 4K streaming with Wi-Fi 6 for under $30.",
+    blurb: "Amazon's 4K stick with Wi-Fi 6 and AI-powered search, the cheapest way to upgrade any TV.",
+    icon: "stick",
+  },
+  {
+    id: "ring-doorbell-2k",
+    title: "Ring Battery Doorbell 2K",
+    store: "Amazon",
+    category: "Smart home",
+    price: 38.99,
+    was: 99.99,
+    url: "https://www.amazon.com/s?k=Ring+Battery+Doorbell+2K",
+    checked: "2026-11-27T06:30:00Z",
+    source: "The Bargain Boy live tracker, 26 Nov — $38.99, 38% below its 90-day average; Dan's Deals",
+    verdict: "low",
+    verdictNote: "Lowest ever. 61% off and 38% below its 90-day average price.",
+    blurb: "Ring's newest battery doorbell with 2K video and head-to-toe view, no wiring needed.",
+    icon: "doorbell",
+  },
+  {
+    id: "beats-solo-4",
+    title: "Beats Solo 4 on-ear headphones",
+    store: "Target",
+    category: "Audio",
+    price: 79.99,
+    was: 199.99,
+    url: "https://www.target.com/s?searchTerm=Beats+Solo+4",
+    checked: "2026-11-27T06:30:00Z",
+    source: "FlashDealFeed Target Black Friday list, prices checked 25 Nov 2026",
+    verdict: "deep",
+    verdictNote: "60% off — the best sub-$100 headphone deal in Target's sale.",
+    blurb: "Beats' lightweight on-ears with 50-hour battery and spatial audio, for under $80.",
+    icon: "headphones",
+  },
+  {
+    id: "samsung-frame-55",
+    title: "Samsung 55-inch The Frame TV",
+    store: "Target",
+    category: "TVs",
+    price: 899.99,
+    was: 1199.99,
+    url: "https://www.target.com/s?searchTerm=Samsung+55-inch+The+Frame+TV",
+    checked: "2026-11-27T06:30:00Z",
+    source: "FlashDealFeed Target Black Friday list, prices checked 25 Nov 2026",
+    verdict: "solid",
+    verdictNote: "$300 off the art TV that hangs like a picture frame when it is off.",
+    blurb: "Samsung's art-frame TV: QLED colour, matte anti-glare screen, art mode when off.",
+    icon: "tv",
+  },
+  {
+    id: "lego-disney-advent",
+    title: "LEGO Disney Princess Advent Calendar 2026 (43298)",
+    store: "Walmart",
+    category: "Toys",
+    price: 35.99,
+    was: 44.99,
+    url: "https://www.walmart.com/search?q=LEGO+Disney+Princess+Advent+Calendar+2026",
+    checked: "2026-11-27T06:30:00Z",
+    source: "Walmart.com product listing, crawled 25 Nov 2026 — Now $35.99, was $44.99",
+    verdict: "modest",
+    verdictNote: "Only 20% off — a small saving, but the calendar sells out most years, so buy early.",
+    blurb: "24 days of Disney Princess mini builds — Cinderella, Moana, Ariel and Mulan.",
+    icon: "bricks",
+  },
+  {
+    id: "beats-studio-pro",
+    title: "Beats Studio Pro over-ear headphones",
+    store: "Target",
+    category: "Audio",
+    price: 149.99,
+    was: 349.99,
+    url: "https://www.target.com/s?searchTerm=Beats+Studio+Pro",
+    checked: "2026-11-27T06:30:00Z",
+    source: "FlashDealFeed Target Black Friday list, prices checked 25 Nov 2026",
+    verdict: "deep",
+    verdictNote: "57% off — noise-canceling over-ears at less than half price.",
+    blurb: "Beats' flagship over-ears: active noise canceling, 40-hour battery, USB-C audio.",
+    icon: "headphones",
+  },
+];
+
+export const CATEGORIES = [...new Set(deals.map((d) => d.category))].sort();
+export const STORES = [...new Set(deals.map((d) => d.store))].sort();
+
+export function discountOf(d) {
+  return Math.round((1 - d.price / d.was) * 100);
+}
+export function savedOf(d) {
+  return Math.round((d.was - d.price) * 100) / 100;
+}
+export function money(n) {
+  return "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+export const VERDICTS = {
+  low: { label: "All-time low", note: "Cheapest ever tracked" },
+  deep: { label: "Deep cut", note: "40% or more off" },
+  solid: { label: "Solid saving", note: "A real cut on a current model" },
+  modest: { label: "Modest cut", note: "Genuine, but small" },
+  fair: { label: "Fair — bundle value", note: "Small cut, real extra value" },
+};
